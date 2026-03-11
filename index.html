@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man Neon Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>PAC-MAN <span class="neon-text">NEON</span></h1>
+            <div class="stats">
+                <div class="stat-item">SCORE: <span id="score">0000</span></div>
+                <div class="stat-item">LIVES: <span id="lives">3</span></div>
+            </div>
+        </header>
+        <div id="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div id="overlay">
+                <div id="overlay-content">
+                    <h2 id="overlay-title">READY?</h2>
+                    <button id="restart-btn">START GAME</button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-controls" class="mobile-only">
+            <div class="control-row">
+                <button id="btn-up" class="ctrl-btn">▲</button>
+            </div>
+            <div class="control-row">
+                <button id="btn-left" class="ctrl-btn">◀</button>
+                <button id="btn-down" class="ctrl-btn">▼</button>
+                <button id="btn-right" class="ctrl-btn">▶</button>
+            </div>
+        </div>
+        <footer>
+            <p class="desktop-only">Use Arrow Keys to move</p>
+            <p class="mobile-only">Use buttons to move</p>
+        </footer>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
